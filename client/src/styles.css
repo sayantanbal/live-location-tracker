@@ -1,0 +1,131 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600&display=swap");
+
+:root {
+  color-scheme: light;
+  font-family: "Space Grotesk", system-ui, sans-serif;
+  background: #f7f4ef;
+  color: #1f2a2e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #fff6e8, #f3efe8);
+}
+
+#app {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 16px 20px;
+  box-shadow: 0 10px 30px rgba(31, 42, 46, 0.08);
+}
+
+.top-bar h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.subtitle {
+  margin: 6px 0 0;
+  color: #60707a;
+}
+
+.auth {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+button {
+  border: none;
+  border-radius: 999px;
+  padding: 10px 18px;
+  background: #244c5a;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+button.ghost {
+  background: transparent;
+  color: #244c5a;
+  border: 1px solid #244c5a;
+}
+
+.status {
+  display: flex;
+  justify-content: space-between;
+  background: #fff;
+  padding: 12px 18px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(31, 42, 46, 0.06);
+}
+
+.map-wrapper {
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 18px 40px rgba(31, 42, 46, 0.12);
+}
+
+#map {
+  height: 70vh;
+  width: 100%;
+}
+
+.user-marker {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid #1f2a2e;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.2);
+}
+
+.user-marker.current {
+  background: #1f9d7a;
+  border-color: #0f5f49;
+}
+
+.user-marker.other {
+  background: #f36b57;
+  border-color: #8c2c1f;
+}
+
+#user-info {
+  font-size: 12px;
+  color: #60707a;
+}
+
+@media (max-width: 768px) {
+  .top-bar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .auth {
+    width: 100%;
+    flex-direction: row;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .status {
+    flex-direction: column;
+    gap: 8px;
+  }
+}

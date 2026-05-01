@@ -1,0 +1,19 @@
+{
+  "name": "live-location-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Real-time live location tracking with OIDC, Socket.IO, Kafka, and Postgres",
+  "scripts": {
+    "dev": "concurrently -n server,client,consumers \"pnpm -C server dev\" \"pnpm -C client dev\" \"pnpm -C consumers dev\"",
+    "build": "pnpm -C server build && pnpm -C client build && pnpm -C consumers build",
+    "start": "pnpm -C server start",
+    "lint": "echo \"No lint configured\""
+  },
+  "keywords": ["realtime", "socket.io", "kafka", "oidc", "postgres"],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.33.0",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

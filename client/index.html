@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Live Location Tracker</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="top-bar">
+        <div>
+          <h1>Live Location Tracker</h1>
+          <p class="subtitle">
+            Real-time movement with OIDC, Socket.IO, Kafka, and Postgres
+          </p>
+        </div>
+        <div class="auth">
+          <button id="login-btn">Login with Google</button>
+          <button id="logout-btn" class="ghost">Logout</button>
+          <div id="user-info"></div>
+        </div>
+      </header>
+
+      <section class="status">
+        <div id="status-text">Checking session...</div>
+        <div id="location-status">Location not started.</div>
+      </section>
+
+      <section class="map-wrapper">
+        <div id="map"></div>
+      </section>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
